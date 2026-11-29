@@ -1,0 +1,17 @@
+**/runtime/*
+!**/runtime/.gitkeep
+**/data/*
+!**/data/.gitkeep
+**/results/*
+!**/results/.gitkeep
+**/transfer/*
+!**/transfer/.gitkeep
+**/.cache/
+**/__pycache__/
+**/.ipynb_checkpoints/
+**/.venv/
+*.pyc
+*.zip
+*.joblib
+*.part
+*.tmp
